@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ryan Investment Database</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">R</div>
+      <div>
+        <div class="title">Ryan Investment Database</div>
+        <div class="subtitle">Dubai, UAE contacts</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="loginCard">
+      <h2>Login</h2>
+      <p class="muted">Default: admin / admin123 (change in server.js)</p>
+      <div class="grid2">
+        <label>Username
+          <input id="username" placeholder="admin" />
+        </label>
+        <label>Password
+          <input id="password" type="password" placeholder="••••••••" />
+        </label>
+      </div>
+      <button id="loginBtn">Sign in</button>
+      <div id="loginMsg" class="msg"></div>
+    </section>
+
+    <section class="card hidden" id="appCard">
+      <div class="toolbar">
+        <input id="search" placeholder="Search name, phone, email, company..." />
+        <button id="refreshBtn">Refresh</button>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>Add Contact</h3>
+          <div class="grid2">
+            <label>Full name
+              <input id="full_name" placeholder="e.g. Ahmed Khan" />
+            </label>
+            <label>Phone
+              <input id="phone" placeholder="e.g. +971..." />
+            </label>
+            <label>Email
+              <input id="email" placeholder="e.g. ahmed@email.com" />
+            </label>
+            <label>Company
+              <input id="company" placeholder="e.g. ABC Holdings" />
+            </label>
+          </div>
+          <label>Notes
+            <textarea id="notes" rows="3" placeholder="Any notes..."></textarea>
+          </label>
+          <div class="row">
+            <div class="pill">Country: <b>Dubai, UAE</b></div>
+            <button id="addBtn">Add</button>
+          </div>
+          <div id="addMsg" class="msg"></div>
+
+          <hr />
+
+          <h3>Import CSV</h3>
+          <p class="muted">Headers supported: full_name, phone, email, company, notes</p>
+          <input type="file" id="csvFile" accept=".csv" />
+          <button id="importBtn">Upload & Import</button>
+          <div id="importMsg" class="msg"></div>
+        </div>
+
+        <div>
+          <h3>Contacts</h3>
+          <div class="muted" id="count"></div>
+          <div id="list" class="list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
